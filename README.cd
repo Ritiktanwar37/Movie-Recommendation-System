@@ -1,0 +1,179 @@
+# 🎬 Movie Recommendation System (NLP-Powered)
+
+<p align="center">
+  <img src="assets/banner.png" alt="Movie Recommender Banner" width="100%">
+</p>
+
+<h3 align="center">🍿 Intelligent Movie Suggestions Using NLP & Machine Learning</h3>
+
+<p align="center">
+  A content-based recommendation engine that suggests similar movies using Natural Language Processing and similarity metrics.
+</p>
+
+---
+
+## 🚀 Overview
+
+The **Movie Recommendation System** is an NLP-driven application that analyzes movie metadata to recommend similar movies based on user input.
+
+It leverages **text vectorization and cosine similarity** to find relationships between movies and deliver accurate recommendations instantly.
+
+---
+
+## 🎯 Key Features
+
+* 🎬 **Top-N Recommendations** – Suggests top 5 similar movies
+* 🧠 **NLP-Based Filtering** – Uses text processing on movie metadata
+* ⚡ **Fast Predictions** – Precomputed similarity matrix for quick results
+* 📊 **Interactive UI** – Streamlit-based user interface
+* 💾 **Model Persistence** – Uses `.pkl` files for efficient loading
+
+---
+
+## 🧠 How It Works
+
+1. Movie datasets are loaded (TMDB dataset)
+2. Important features are combined:
+
+   * Genres
+   * Keywords
+   * Cast
+   * Crew
+3. Text data is preprocessed using NLP techniques
+4. Converted into vectors using **CountVectorizer**
+5. **Cosine similarity** is calculated between movies
+6. Top similar movies are recommended
+
+---
+
+## 🏗️ System Architecture
+
+```
+User Input (Movie Name)
+        ↓
+Streamlit UI (app.py)
+        ↓
+Load Data (movies.pkl, similarity.pkl)
+        ↓
+Recommendation Function
+        ↓
+Cosine Similarity Matching
+        ↓
+Top 5 Movie Results
+```
+
+---
+
+## 📂 Project Structure
+
+```
+movie_recommender_system/
+│
+├── app.py                          # Streamlit application
+├── movie recommender system.ipynb  # Model development notebook
+├── movies.pkl                      # Processed movie data
+├── similarity.pkl                  # Similarity matrix
+├── tmdb_5000_movies.csv            # Dataset
+├── tmdb_5000_credits.csv           # Dataset
+├── requirements.txt                # Dependencies
+```
+
+---
+
+## ⚙️ Getting Started
+
+### 🔹 1. Clone Repository
+
+```bash
+git clone https://github.com/your-username/movie-recommender-system.git
+cd movie-recommender-system
+```
+
+---
+
+### 🔹 2. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+### 🔹 3. Run the Application
+
+```bash
+streamlit run app.py
+```
+
+📌 Open in browser:
+
+```
+http://localhost:8501
+```
+
+---
+
+## 💡 Example
+
+**Input:**
+
+```
+Batman Begins
+```
+
+**Output:**
+
+```
+The Dark Knight
+Batman
+Batman Returns
+The Dark Knight Rises
+10th & Wolf
+```
+
+---
+
+## 🛠️ Tech Stack
+
+* 🐍 Python
+* 📊 Pandas, NumPy
+* 🤖 Scikit-learn
+* 🧠 NLP (CountVectorizer)
+* 🎨 Streamlit
+
+---
+
+## 📸 UI Preview
+
+<p align="center">
+  <img src="assets/ui.png" alt="App UI" width="80%">
+</p>
+
+---
+
+## 🔮 Future Improvements
+
+* 🎥 Add movie posters using TMDB API
+* 🤖 Deep learning-based recommendations
+* ☁️ Deploy on cloud (AWS / Render)
+* 🔍 Add search autocomplete
+
+---
+
+## 🙌 Acknowledgements
+
+* TMDB Dataset
+* Scikit-learn Library
+
+---
+
+## 📬 Contact
+
+For queries or collaboration:
+📧 Your Email Here
+
+---
+
+<p align="center">
+  ⭐ If you like this project, consider giving it a star!
+</p>
